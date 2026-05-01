@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <title>Jokenpô</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Jokenpô</h1>
+        <p>Escolha sua jogada:</p>
+
+        <div class="buttons">
+            <button class="rock" onclick="playHuman('rock')"><img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGt4Zzkyb2M1Z3d1Mmo0Mnd3Z3R5OWlxZnBldWZhNm5nc2x3YnN4NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ptIluiK86y7IEnKlmD/giphy.gif" alt="animated hand making a rock gesture with repeated motion in a dark background scene" width="100px" height="100px"></button>
+
+            <button class="paper" onclick="playHuman('paper')"><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWN1ZWF3ZDJnZmVnNXp1NTUwanFra2JkM2d5aWh6encyZDVyZnI1dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rcFs59ww1R7yeFszmo/giphy.gif" alt="animated hand opening into a paper gesture with gentle motion against a dark background" width="100px" height="100px"></button>
+
+            <button class="scissors" onclick="playHuman('scissors')"><img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY216MjlseGNhcnV1MTBxd3lsbDgwbDhqaXo1Nm9teXRsdXVrdXRzNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VEn0W3yNCTFZRBVQIn/giphy.gif" alt="animated blue scissors blades moving in a dark background to represent the scissors choice" width="100px" height="100px"></button>
+        </div>
+
+        <p class="user-choice"> </p>
+        <p class="computer-choice"> </p>
+
+        <p class="result"></p>
+
+        <p class="your-score">Sua Pontuação: <span id="userScore">0</span></p>
+        <p class="computer-score">Pontuação da máquina: <span id="computerScore">0</span></p>
+    </div>
+</body>
+
+<script src="./script.js"></script>
+</html>
